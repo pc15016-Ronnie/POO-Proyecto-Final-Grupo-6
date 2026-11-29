@@ -11,5 +11,6 @@ Esta carpeta reúne la evidencia y las instrucciones para la demostración final
 | `checklist-final.md` | Validaciones obligatorias antes de la tutoría |
 | `evidencias-verificacion.md` | Resultados obtenidos durante la implementación |
 | `guia-completa-ejecucion.md` | Guía extensa para ejecutar, probar y demostrar el proyecto |
+| `preparacion-defensa-express.md` | Resumen intensivo, demo y preguntas para la defensa |
 
 Todos los integrantes deben poder ejecutar y explicar cualquier bloque, aunque tengan un responsable principal.

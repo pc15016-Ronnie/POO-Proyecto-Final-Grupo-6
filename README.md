@@ -727,6 +727,7 @@ Los comandos y criterios de aceptación están en
 * [Checklist final](docs/entrega-3/checklist-final.md)
 * [Evidencias de verificación](docs/entrega-3/evidencias-verificacion.md)
 * [Guía completa de ejecución y demostración](docs/entrega-3/guia-completa-ejecucion.md)
+* [Preparación express para la defensa](docs/entrega-3/preparacion-defensa-express.md)
 
 El tutor puede elegir a cualquier integrante para explicar código, base de datos, Swagger, pruebas, Git,
 Docker, Kubernetes o `act`; por ello los cuatro deben ejecutar y ensayar la demostración completa.
